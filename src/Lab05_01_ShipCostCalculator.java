@@ -15,6 +15,7 @@ public class Lab05_01_ShipCostCalculator {
        } else {
            trash = in.nextLine();
            System.out.println("\n Invalid input. Retry and enter a number.");
+           return;
        }
 
        if(item < 100) {
